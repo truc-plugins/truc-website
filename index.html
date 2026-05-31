@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>株式会社truc</title>
+  <meta name="description" content="株式会社truc — Recording Engineer 照内紀雄が運営する、ゲーム・プラグイン配布とPodcast「The Radio Universe Channel」のポータルサイト。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-link">
+        <img src="logo.png" alt="株式会社truc" class="logo-img" onerror="this.src='logo.svg'" />
+      </a>
+      <nav class="nav">
+        <a href="#profile">Profile</a>
+        <a href="#products">作品</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#about">会社概要</a>
+        <a href="#contact" class="btn-nav">お問い合わせ</a>
+      </nav>
+      <button class="hamburger" aria-label="メニュー" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="mobile-nav" hidden>
+    <a href="#profile">Profile</a>
+    <a href="#products">作品</a>
+    <a href="#podcast">Podcast</a>
+    <a href="#about">会社概要</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="container hero-content">
+      <h1 class="hero-title">
+        The Radiant<br />
+        <span class="accent">Unbreakable Chain</span>
+      </h1>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">作品を見る</a>
+        <a href="#podcast" class="btn btn-ghost">Podcastを聴く</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">↓</div>
+  </section>
+
+  <!-- ===== PROFILE ===== -->
+  <section class="section section--dark" id="profile">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PROFILE</span>
+        <h2 class="section-title">照内 紀雄</h2>
+        <p class="section-desc-en">Norikatsu Teruuchi</p>
+      </div>
+      <div class="profile-grid">
+        <div class="profile-bio">
+          <p class="profile-text">
+            青葉台スタジオ所属のエンジニア。株式会社truc代表取締役。<br />
+            Vaundy、[Alexandros]、キタニタツヤ、a子、大橋ちっぽけ、和ぬか、Dios、CLAN QUEENなどを手掛ける。<br />
+            趣味は野営、筋トレ、育児。
+          </p>
+          <div class="profile-links">
+            <a href="https://www.aobadaistudio.co.jp/norikatsu-teruuchi"
+               target="_blank" rel="noopener" class="profile-link">
+              <span class="profile-link-icon">🎙</span>
+              Works — 青葉台スタジオ
+            </a>
+            <a href="https://x.com/teru087?s=21&t=-O6dQpqjYrJJFDR1JbHJAw"
+               target="_blank" rel="noopener" class="profile-link">
+              <span class="profile-link-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.844L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </span>
+              @teru087
+            </a>
+          </div>
+        </div>
+
+        <!-- MEDIA -->
+        <div class="media-wrap">
+          <h3 class="media-heading">Media</h3>
+          <ul class="media-list">
+            <li class="media-item">
+              <a href="https://www.snrec.jp/entry/PR/special/monitor-headphone_qdc_frontier"
+                 target="_blank" rel="noopener" class="media-link">
+                <span class="media-label">Sound &amp; Recording Magazine</span>
+                <span class="media-desc">イヤホンレビュー — qdc Frontier</span>
+                <span class="media-arrow">→</span>
+              </a>
+            </li>
+            <!-- 追加のメディア出演はここに -->
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PRODUCTS</span>
+        <h2 class="section-title">作品一覧</h2>
+        <p class="section-desc">ゲーム・プラグインを無料配布中。今後有料販売も予定しています。</p>
+      </div>
+
+      <div class="tab-bar">
+        <button class="tab active" data-tab="all">すべて</button>
+        <button class="tab" data-tab="game">ゲーム</button>
+        <button class="tab" data-tab="plugin">プラグイン</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+
+        <article class="card" data-category="plugin">
+          <div class="card-thumb card-thumb--placeholder">
+            <span class="card-thumb-icon">🔌</span>
+          </div>
+          <div class="card-body">
+            <span class="badge badge--free">FREE</span>
+            <span class="badge badge--plugin">PLUGIN</span>
+            <h3 class="card-title">trucComp@Vo</h3>
+            <p class="card-desc">Ultimate Vocal Compressor</p>
+            <a href="https://github.com/truc-plugins/trucCompVo/releases/tag/v1.0.0" target="_blank" rel="noopener" class="btn btn-sm btn-primary">入手する</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="game">
+          <div class="card-thumb card-thumb--placeholder">
+            <span class="card-thumb-icon">💩</span>
+          </div>
+          <div class="card-body">
+            <span class="badge badge--free">FREE</span>
+            <span class="badge badge--game">GAME</span>
+            <h3 class="card-title">うんこバクバクゲーム</h3>
+            <p class="card-desc">trucが贈る爽快アクションゲーム。バクバク食べてハイスコアを目指せ！</p>
+            <a href="https://truc-plugins.github.io/UnkoBakuBakuGame/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">プレイする</a>
+          </div>
+        </article>
+
+        <article class="card card--soon">
+          <div class="card-thumb card-thumb--soon">
+            <span class="card-thumb-icon">✨</span>
+          </div>
+          <div class="card-body">
+            <span class="badge badge--soon">COMING SOON</span>
+            <h3 class="card-title">新作準備中</h3>
+            <p class="card-desc">現在鋭意開発中です。お楽しみに！</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PODCAST ===== -->
+  <section class="section section--dark" id="podcast">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PODCAST</span>
+        <h2 class="section-title">The Radio Universe Channel</h2>
+        <p class="section-desc">
+          株式会社trucが運営するPodcast番組。<br />
+          お好みのプラットフォームでお聴きください。
+        </p>
+      </div>
+
+      <div class="podcast-platforms">
+
+        <a href="https://open.spotify.com/show/1gOWVsRSqsi0Q5509JS0YV?si=qaXSAOTETJeXCPtJwP0Gng"
+           target="_blank" rel="noopener" class="platform-card">
+          <div class="platform-icon platform-icon--spotify">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.441 17.326a.748.748 0 01-1.03.249c-2.82-1.724-6.369-2.114-10.548-1.158a.748.748 0 01-.333-1.459c4.572-1.045 8.492-.595 11.661 1.338a.748.748 0 01.25 1.03zm1.452-3.232a.937.937 0 01-1.288.308c-3.228-1.983-8.148-2.558-11.97-1.4a.938.938 0 01-.577-1.789c4.363-1.327 9.786-.684 13.527 1.594a.937.937 0 01.308 1.287zm.125-3.365C15.29 8.48 9.101 8.277 5.698 9.318a1.125 1.125 0 01-.66-2.15c3.916-1.2 10.427-.968 14.541 1.607a1.125 1.125 0 01-1.561 1.954z"/>
+            </svg>
+          </div>
+          <div class="platform-info">
+            <span class="platform-name">Spotify</span>
+            <span class="platform-action">今すぐ聴く →</span>
+          </div>
+        </a>
+
+        <a href="https://stand.fm/channels/66f2803c06dbc95aee3dc9bd"
+           target="_blank" rel="noopener" class="platform-card">
+          <div class="platform-icon platform-icon--standfm">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/>
+            </svg>
+          </div>
+          <div class="platform-info">
+            <span class="platform-name">stand.fm</span>
+            <span class="platform-action">今すぐ聴く →</span>
+          </div>
+        </a>
+
+        <a href="https://youtube.com/@truc_radio?si=OLcu0WySKpQRAN-O"
+           target="_blank" rel="noopener" class="platform-card">
+          <div class="platform-icon platform-icon--youtube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+            </svg>
+          </div>
+          <div class="platform-info">
+            <span class="platform-name">YouTube</span>
+            <span class="platform-action">チャンネルを見る →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="podcast-embed">
+        <iframe style="border-radius:12px"
+          src="https://open.spotify.com/embed/show/1gOWVsRSqsi0Q5509JS0YV?utm_source=generator&theme=0"
+          width="100%" height="232" frameBorder="0" allowfullscreen=""
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy" title="The Radio Universe Channel on Spotify">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">ABOUT</span>
+        <h2 class="section-title">会社概要</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-logo-wrap">
+          <img src="logo.png" alt="株式会社truc ロゴ" class="about-logo" onerror="this.src='logo.svg'" />
+        </div>
+        <div>
+          <table class="about-table">
+            <tbody>
+              <tr><th>会社名</th><td>株式会社truc</td></tr>
+              <tr><th>代表者</th><td>照内 紀雄</td></tr>
+              <tr><th>事業内容</th><td>ゲーム・プラグインの開発・販売・配布 / Podcast番組制作</td></tr>
+              <tr><th>URL</th><td>truc.london</td></tr>
+              <tr><th>X (Twitter)</th><td>
+                <a href="https://x.com/truc__inc?s=21&t=-O6dQpqjYrJJFDR1JbHJAw"
+                   target="_blank" rel="noopener" class="table-link">@truc__inc</a>
+              </td></tr>
+              <tr><th>Podcast</th><td>The Radio Universe Channel</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--accent" id="contact">
+    <div class="container contact-inner">
+      <h2 class="contact-title">お問い合わせ</h2>
+      <p class="contact-sub">ご質問・コラボレーションのご依頼はこちらからどうぞ。</p>
+      <a href="mailto:master@truc.london" class="btn btn-primary btn-lg">
+        メールを送る
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="logo.png" alt="株式会社truc" class="footer-logo" onerror="this.src='logo.svg'" />
+      <div class="footer-links">
+        <a href="#profile">Profile</a>
+        <a href="#products">作品</a>
+        <a href="#podcast">Podcast</a>
+        <a href="#about">会社概要</a>
+        <a href="#contact">お問い合わせ</a>
+        <a href="https://x.com/truc__inc?s=21&t=-O6dQpqjYrJJFDR1JbHJAw" target="_blank" rel="noopener">X @truc__inc</a>
+      </div>
+      <p class="footer-copy">&copy; 2024 株式会社truc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
